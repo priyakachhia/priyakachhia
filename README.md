@@ -14,7 +14,7 @@ Business Intelligence | Data Analytics | AI & Automation
 
 I'm a data and business intelligence professional with 3+ years of experience in market research, reporting automation and data quality at NielsenIQ. I'm currently pursuing my MS in Information Systems at the University of Cincinnati.
 
-I enjoy working across the analytics lifecycle, from designing relational databases and writing SQL queries to developing interactive dashboards and business applications. I also explore AI-assisted development and vibe coding to turn ideas into working prototypes.
+I enjoy working across the analytics lifecycle, from designing relational databases and writing SQL queries to developing interactive dashboards and business applications.I use AI-assisted development to rapidly prototype interactive dashboards and web applications.
 
 - 🔭 Currently building a Retail Decision Support System
 - 🌱 Exploring AI-powered analytics and workflow automation
